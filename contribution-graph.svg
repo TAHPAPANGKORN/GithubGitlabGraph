@@ -16,8 +16,8 @@
 <text x="548" y="30" font-size="9" font-family="sans-serif" fill="#767676">Nov</text>
 <text x="596" y="30" font-size="9" font-family="sans-serif" fill="#767676">Dec</text>
 
-  <rect x="20" y="35" width="10" height="10" fill="#ffb380" rx="2" ry="2">
-      <title>2025-12-28: 5 GitLab</title>
+  <rect x="20" y="35" width="10" height="10" fill="#ebedf0" rx="2" ry="2">
+      <title>2025-12-28: No contributions</title>
     </rect>
 <rect x="20" y="47" width="10" height="10" fill="#ebedf0" rx="2" ry="2">
       <title>2025-12-29: No contributions</title>
@@ -1110,6 +1110,9 @@
     </rect>
 <rect x="644" y="35" width="10" height="10" fill="#ebedf0" rx="2" ry="2">
       <title>2026-12-27: No contributions</title>
+    </rect>
+<rect x="644" y="47" width="10" height="10" fill="#ebedf0" rx="2" ry="2">
+      <title>2026-12-28: No contributions</title>
     </rect>
 
   
